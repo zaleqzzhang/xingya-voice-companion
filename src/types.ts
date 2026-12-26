@@ -27,6 +27,7 @@ export interface Topic {
   answer: string;
   fact: string;
   color: string;
+  audio?: string;
 }
 
 export interface ChatMessage {

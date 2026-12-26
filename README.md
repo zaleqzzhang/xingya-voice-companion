@@ -46,8 +46,8 @@ https://zaleqzzhang.github.io/xingya-voice-companion/
 
 ## 素材与配音
 
-- 插画：沿用「星芽打字岛」原创 AI 生成角色与场景，统一薄荷绿小龙、珊瑚围巾、金星触角。
-- 配音：MiniMax Speech 2.8 HD，四种音色，AAC-LC 48 kHz，响度归一 -16 LUFS。
+- 插画：混元图像大模型生成的原创高保真 3D 黏土场景（宇宙、英语课堂、冰淇淋店、作业辅导、森林自然、地理旅行、历史亭台、快乐聊天），统一薄荷绿小龙、珊瑚围巾、金星触角；部分基础角色沿用「星芽打字岛」原创设定。
+- 配音：MiniMax Speech 2.8 HD，四种模式音色 + 四段知识讲解，共 8 段预生成音频，AAC-LC 48 kHz，响度归一 -16 LUFS。
 - 图标：由角色头像裁切生成 192 / 512 / maskable / apple-touch-icon。
 
 ## 技术栈

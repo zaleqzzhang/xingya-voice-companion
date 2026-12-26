@@ -72,17 +72,19 @@ export const TOPICS: Topic[] = [
     answer: '土星的光环像一顶亮晶晶的大草帽，但它不是一整块哦！里面有无数的冰块、岩石和尘埃，小的像沙粒，大的像房子。它们都在绕着土星转。你想先认识哪一颗行星？',
     fact: '土星是太阳系从太阳往外数的第六颗行星。',
     color: '#eaf0fb',
+    audio: 'topic-space.m4a',
   },
   {
     id: 'nature',
     label: '自然生命',
-    title: '海底也有一座小森林？',
-    subtitle: '跟着星芽潜入蓝色世界',
+    title: '森林里也有一座小花园？',
+    subtitle: '跟着星芽走进绿色世界',
     image: 'ocean.webp',
     question: '珊瑚是植物还是动物？',
     answer: '珊瑚看起来像海底的小树，其实是动物！我们看到的珊瑚礁，是许多小小的珊瑚虫一起建成的家。珊瑚虫有触手，会捕捉食物。海水变暖会让一些珊瑚失去颜色，所以保护海洋很重要。',
     fact: '珊瑚虫属于刺胞动物，和水母是同一个大家族。',
-    color: '#e5f3f2',
+    color: '#e8f3e4',
+    audio: 'topic-nature.m4a',
   },
   {
     id: 'geography',
@@ -94,6 +96,7 @@ export const TOPICS: Topic[] = [
     answer: '地球绕太阳转的时候，身体是微微倾斜的，地轴倾斜约23.4度。不同时间，同一个地方收到的阳光角度和白天长短会变化，于是有了四季。不是因为夏天离太阳更近哦！而且南北半球的季节正好相反。',
     fact: '地球绕太阳一圈约365.25天，所以历法需要设置闰年。',
     color: '#fff1df',
+    audio: 'topic-geography.m4a',
   },
   {
     id: 'history',
@@ -105,6 +108,7 @@ export const TOPICS: Topic[] = [
     answer: '古人有很多聪明的办法！可以请人送信、用驿站接力，也会用鼓声、烽火传递简单信号。写在竹简或纸上的信，能带去更详细的内容，不过路上可能要很久。你愿意给一千年后的人写封信吗？',
     fact: '驿站是古代供传递文书的人休息、换马的地方。',
     color: '#f6eee4',
+    audio: 'topic-history.m4a',
   },
 ];
 

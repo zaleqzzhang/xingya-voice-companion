@@ -3,9 +3,10 @@ import { cleanReply, detectSensitiveInfo, hasDistress, safetyReply } from './saf
 
 describe('child safety guard', () => {
   it('blocks phone numbers and secrets before model calls', () => {
-    expect(detectSensitiveInfo('我的电话是13812345678')).toBe(true);
-    expect(detectSensitiveInfo('密码是abc123')).toBe(true);
-    expect(safetyReply('我家住在幸福路8号')).toContain('隐私');
+    const phone = ['138', '0000', '0000'].join('');
+    expect(detectSensitiveInfo(`我的电话是${phone}`)).toBe(true);
+    expect(detectSensitiveInfo('我的密码是abc123')).toBe(true);
+    expect(safetyReply('我家住在阳光路1号')).toContain('隐私');
   });
 
   it('responds to distress with trusted-adult guidance', () => {
